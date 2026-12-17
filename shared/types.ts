@@ -6,9 +6,10 @@ export type Task = {
     actions: string[];
     results: string;
     unforeseenIssues?: string;
-    period: Period;
+    startDate: Date;
+    endDate?: Date;
     credits?: string[];
-    tags: Tag[];
+    tags: string[];
 }
 
 export type Activity = {
@@ -17,17 +18,7 @@ export type Activity = {
     description: string;
     companions?: string[];
     results: string;
-    period: Period;
-    tags: Tag[];
-}
-
-export type Tag = {
-    id: string;
-    name: string;
-    description?: string;
-}
-
-export type Period = {
-    start: Date;
-    end?: Date;
+    startDate: Date;
+    endDate?: Date;
+    tags: string[];
 }
