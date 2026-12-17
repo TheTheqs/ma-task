@@ -1,5 +1,6 @@
 export type Task = {
     id: string;
+    externalId?: string;
     title: string;
     context: string;
     actions: string[];

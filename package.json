@@ -1,7 +1,7 @@
 {
   "name": "ma-tasks",
   "version": "0.1.0",
-  "description": "MaTask is a fullstack application for managing tasks, built with React, Node.js, Express, and MongoDB. The main goal is to test technologies while creating a useful application.",
+  "description": "MaTask is a fullstack application for managing tasks, built with React, Node.js, and Express. The main goal is to test technologies while creating a useful application.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
